@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio Layout - Sofia Mendoza</title>
+<link href="style.css" rel="stylesheet"/>
+<style>
+/* Theme classes (Bonus) */
+body.light-theme { background-color: #fff0f5; color: #333; }
+body.dark-theme  { background-color: #121212; color: #f0f0f0; }
+body { transition: background-color .3s, color .3s, font-size .2s; }
+</style></head>
+<body class="light-theme">
+<div id="spinner">
+<div class="loader"></div>
+</div>
+<header>
+  My Portfolio
+</header>
+<nav class="nav-bar">
+<a href="#summary">Summary</a>
+<a href="#education">Education</a>
+<a href="#experience">Experience</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+<a class="resume-btn" download="" href="https://docs.google.com/document/d/14STMIGtObyJw1OqS8vbxHX9NTK83JT9FZh3Nr-WV450/export?format=pdf" target="_blank">Download Resume</a><span id="downloadCount" style="margin-left:8px; font-weight:bold;">(Downloads: 0)</span>
+</nav>
+<main class="main-container">
+<section id="summary">
+<h2>Summary</h2>
+<p>Hi! My name is Sofia Mendoza. I’m a student at Northern Arizona University double majoring in Data Science and Software Engineering with a minor in Advertising. I’m passionate about blending creativity with technical skills using data, coding, and design to solve problems and create meaningful digital experiences. I’m also deeply involved in leadership and community on campus.</p>
+</section>
+<section id="education">
+<h2>Education</h2>
+
+<div id="eduTableHook"></div></section>
+<section id="experience">
+<h2>Experience</h2>
+
+<div id="expTableHook"></div></section>
+<section class="skills-grid" id="skills">
+<h2>Skills</h2>
+<form id="skillForm" style="margin:10px 0; display:flex; gap:8px; flex-wrap:wrap;"><input id="skillInput" placeholder="Add a skill (e.g., React, SQL)" required="True" type="text"/><button type="submit">Add Skill</button></form><div class="grid-container">
+<div class="grid-item highlight">Python</div>
+<div class="grid-item">Java</div>
+<div class="grid-item">SQL</div>
+<div class="grid-item">HTML</div>
+<div class="grid-item">CSS</div>
+<div class="grid-item">JavaScript</div>
+<div class="grid-item">R</div>
+<div class="grid-item">Excel</div>
+<div class="grid-item">Tableau</div>
+<div class="grid-item">React.js</div>
+<div class="grid-item">Express.js</div>
+<div class="grid-item">PostgreSQL</div>
+<div class="grid-item">Project Management</div>
+<div class="grid-item">Leadership</div>
+<div class="grid-item">Content Creation</div>
+</div>
+</section>
+<section class="projects-grid" id="projects">
+<h2>Projects</h2>
+
+<div class="grid-container" id="projectsList"></div></section>
+<section id="contact">
+<h2>Contact Information</h2>
+<p>Email: <a href="mailto:sim89@nau.edu">sim89@nau.edu</a></p>
+<p><a href="https://github.com/sm020404" target="_blank">GitHub</a> | <a href="https://www.linkedin.com/in/sofia-mendoza-a12063294/" target="_blank">LinkedIn</a></p>
+</section>
+<section id="customize"><h2>Customize</h2><div style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;"><button id="themeToggle">Toggle Dark/Light</button><label for="fontSize">Font Size</label><input id="fontSize" max="22" min="12" type="range" value="16"/><span id="fontSizeValue" style="margin-left:6px; color:#666;">16px</span><label for="bgColor">Background</label><input id="bgColor" type="color" value="#ffffff"/></div></section></main>
+<footer>
+<p>© 2025 Sofia Mendoza</p>
+</footer>
+<script>
+  window.addEventListener("load", function() {
+    setTimeout(function() {
+      document.getElementById("spinner").style.display = "none";
+    }, 2000);
+  });
+</script>
+<script src="homework8/app.js"></script></body>
+</html>
